@@ -5,7 +5,7 @@ os = "macos"
 
     [[OpenSSL.download]]
     sha256 = "a4bd742ec44327523397f27d4dd956ab1db6bb75de347a5aaa68c9e12f84d786"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.aarch64-apple-darwin.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.aarch64-apple-darwin.tar.gz"
 [[OpenSSL]]
 arch = "aarch64"
 git-tree-sha1 = "dbf285f63ff2fe2f23413ff6229c2ccfb3cf3bcc"
@@ -14,7 +14,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "46eb47d4b6992d0a6be6334f8dc8a9656ee9a78a60321bbeb873b84ccffbbe10"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.aarch64-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.aarch64-linux-gnu.tar.gz"
 [[OpenSSL]]
 arch = "aarch64"
 git-tree-sha1 = "0431150e18832bb7f29c40dbe86ab7a3300524b3"
@@ -23,7 +23,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "3991b68fdf1fd795ea38c3bc070acb4410e3b125fad195bf91355895b4f5e0f0"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.aarch64-linux-musl.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.aarch64-linux-musl.tar.gz"
 [[OpenSSL]]
 arch = "aarch64"
 git-tree-sha1 = "d5fbb2b207338df1723d6856fc47e55830452bb6"
@@ -31,7 +31,7 @@ os = "freebsd"
 
     [[OpenSSL.download]]
     sha256 = "d9e51f528ead79d3a84a429d8ed71b27d7abcf54c9824a313f7f06c917399732"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.aarch64-unknown-freebsd.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.aarch64-unknown-freebsd.tar.gz"
 [[OpenSSL]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -41,7 +41,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "554bc3427a90558e0de255cae1c604bbca7aa80c8eef575bade8e1cf4da6cf9c"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.armv6l-linux-gnueabihf.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.armv6l-linux-gnueabihf.tar.gz"
 [[OpenSSL]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -51,7 +51,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "71fe1bdaba82baec242ffaff32e6a9155f7f6d26f2f22599bef6aa9e277fce2a"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.armv6l-linux-musleabihf.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.armv6l-linux-musleabihf.tar.gz"
 [[OpenSSL]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -61,7 +61,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "dbae1aab94eb16f71f559b6377d1b4183d188ed1c5ed341a4f11cab9d8908e97"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.armv7l-linux-gnueabihf.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.armv7l-linux-gnueabihf.tar.gz"
 [[OpenSSL]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -71,7 +71,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "364b3ea2305a1c065ce288adaf466054da0324450d49732bf3200f52588a304a"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.armv7l-linux-musleabihf.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.armv7l-linux-musleabihf.tar.gz"
 [[OpenSSL]]
 arch = "i686"
 git-tree-sha1 = "3f09a2f663d710f979699653d3fd77b7a37566c0"
@@ -80,7 +80,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "5d14008f2dcdfe37b9130c9cf516f9cd0a19e23b813189de42bec36d74cbaa7d"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.i686-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.i686-linux-gnu.tar.gz"
 [[OpenSSL]]
 arch = "i686"
 git-tree-sha1 = "8a53ab7e4786903157eb1b69e8fa664323881f96"
@@ -89,15 +89,15 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "ff266fc7137d024290c2ec1d3e6a31e3560391bb260bae4023be359506cc3b01"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.i686-linux-musl.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.i686-linux-musl.tar.gz"
 [[OpenSSL]]
 arch = "i686"
-git-tree-sha1 = "e6128128f37914f18f691ebe834295c3cb7e3bde"
+git-tree-sha1 = "6b4f879fb6b0048c0ce7a484df9d66522546fe7c"
 os = "windows"
 
     [[OpenSSL.download]]
-    sha256 = "43ebdceb74f512526b313626d9e6fc5b78d71ef92fcc08c978ee3a01b65337d4"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.i686-w64-mingw32.tar.gz"
+    sha256 = "659daf59e84e28d18ff5791b132c4d71ab3a0ce60d9990ea02553f4428f63270"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.i686-w64-mingw32.tar.gz"
 [[OpenSSL]]
 arch = "powerpc64le"
 git-tree-sha1 = "b4d818c39c4cb0f03fc2151c290828f8e2d08863"
@@ -106,7 +106,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "a7f6c95bf6f3780af05d1005928e139e9a2159ddca814573b3ce132b1dedeb55"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.powerpc64le-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.powerpc64le-linux-gnu.tar.gz"
 [[OpenSSL]]
 arch = "riscv64"
 git-tree-sha1 = "03657b7f7cec57823d3161ee52a466b700b3c6ea"
@@ -115,7 +115,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "c8f95a5769817a2fb40d6a15136b86e759d8499dfe4c0809d82b9ac9805a373d"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.riscv64-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.riscv64-linux-gnu.tar.gz"
 [[OpenSSL]]
 arch = "x86_64"
 git-tree-sha1 = "06c19ae230bb655fcdc043b6ddd41126b68320ce"
@@ -123,7 +123,7 @@ os = "macos"
 
     [[OpenSSL.download]]
     sha256 = "113d38c26ed28cf19996d78491b0d0dbb5c73818da5992dca53177268ec85bb8"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.x86_64-apple-darwin.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.x86_64-apple-darwin.tar.gz"
 [[OpenSSL]]
 arch = "x86_64"
 git-tree-sha1 = "83481970e4197e617d02e07901fe6d0091474771"
@@ -132,7 +132,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "f8654623e774858f4a485e934978881a6f02d8f2639d9a0ee2166393376d6a72"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.x86_64-linux-gnu.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.x86_64-linux-gnu.tar.gz"
 [[OpenSSL]]
 arch = "x86_64"
 git-tree-sha1 = "db8400b6242f3e287b9355f7298ffc14b662d62a"
@@ -141,7 +141,7 @@ os = "linux"
 
     [[OpenSSL.download]]
     sha256 = "c705cc550a1261fea7b4c59d6576cf3f6d1951ff75501cd838a780bbeba1b881"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.x86_64-linux-musl.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.x86_64-linux-musl.tar.gz"
 [[OpenSSL]]
 arch = "x86_64"
 git-tree-sha1 = "94a5417f80607b1b72782dd6fd17b2b9e24bd9dd"
@@ -149,12 +149,12 @@ os = "freebsd"
 
     [[OpenSSL.download]]
     sha256 = "3a90fb8a50c457ef5e23ed53213cfe7b03c6643da3b536f8bc98d0725afcc5d3"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.x86_64-unknown-freebsd.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.x86_64-unknown-freebsd.tar.gz"
 [[OpenSSL]]
 arch = "x86_64"
-git-tree-sha1 = "2199b999f8d871a030134c6e7cc1ff305a043b6d"
+git-tree-sha1 = "815d8ee84147b76f962cd97666aa1cdefad1bf3c"
 os = "windows"
 
     [[OpenSSL.download]]
-    sha256 = "15298e898cd517e2879b4fa19b026caafe1cd2736633a1582fa0d36e9be7f0b5"
-    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.10+0/OpenSSL.v3.5.10.x86_64-w64-mingw32.tar.gz"
+    sha256 = "d91c4be373717c76f707d872c30ae016659ae4eaabbf9b4e3a4910066adb3d74"
+    url = "https://github.com/JuliaBinaryWrappers/OpenSSL_jll.jl/releases/download/OpenSSL-v3.5.1001+0/OpenSSL.v3.5.1001.x86_64-w64-mingw32.tar.gz"
